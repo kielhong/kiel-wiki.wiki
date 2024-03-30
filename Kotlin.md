@@ -34,10 +34,7 @@ https://github.com/spring-projects/spring-restdocs/issues/677 \
 mockMvc.get("/hello")
     .andExpect {
        status { isOk }
-       content {
-            string(containsString("Hello, World"))
-        }
     }.andDo {
-        handle(document("home"))
+       handle(document("home"))
     }
 ```
