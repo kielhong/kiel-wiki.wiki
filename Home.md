@@ -13,6 +13,10 @@ Welcome to the kiel-wiki wiki Home
 * Gradle test fixtures : https://docs.gradle.org/current/userguide/java_testing.html#sec:java_test_fixtures 
 
 ***
+# Kotlin
+* filter with mulitple condition
+
+***
 
 # Kubernetes
 * kubectl command : https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands
