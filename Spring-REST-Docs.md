@@ -1,5 +1,5 @@
 ## Links
-* Spring Restdocs : https://docs.spring.io/spring-restdocs/docs/current/reference/htmlsingle/
+* Spring REST Docs : https://docs.spring.io/spring-restdocs/docs/current/reference/htmlsingle/
 * Asciidoctor : https://docs.asciidoctor.org/asciidoctor/latest/
 * Asciidoctor Gradle Plugin : https://github.com/asciidoctor/asciidoctor-gradle-plugin
 
