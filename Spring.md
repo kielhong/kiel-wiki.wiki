@@ -16,4 +16,9 @@ mockMvc.get("/hello")
        handle(document("home"))
     }
 ```
-
+MockMvcResultHandlersDsl extension 을 추가하면 `document(...)` 로 바로 사용 가능
+```
+    fun MockMvcResultHandlersDsl.document(identifier: String, vararg snippets: Snippet) {
+        handle(MockMvcRestDocumentation.document(identifier, *snippets))
+    }
+```
