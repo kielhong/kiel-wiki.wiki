@@ -2,8 +2,8 @@
 # Spring Restdocs 
 ## Links
 * Spring Restdocs : https://docs.spring.io/spring-restdocs/docs/current/reference/htmlsingle/
-* asciidoctor : https://docs.asciidoctor.org/asciidoctor/latest/
-* asciidoctor gradle plugin : https://github.com/asciidoctor/asciidoctor-gradle-plugin
+* Asciidoctor : https://docs.asciidoctor.org/asciidoctor/latest/
+* Asciidoctor Gradle Plugin : https://github.com/asciidoctor/asciidoctor-gradle-plugin
 
 ## MockMvc kotlin Dsl 과 Spring Rest docs
 https://github.com/spring-projects/spring-restdocs/issues/677 \
