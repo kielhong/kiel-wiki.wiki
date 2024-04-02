@@ -1,0 +1,14 @@
+# H2 Database
+## Range Table
+* 링크 : https://www.h2database.com/html/systemtables.html
+* 설명 : range 테이블은 start 부터 end 까지 값을 반환하는 system table 이다.
+for loop 역활을 할 수 있다.
+
+```
+SELECT X FROM SYSTEM_RANGE(1, 10);
+-- 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+SELECT X FROM SYSTEM_RANGE(1, 10, 2);
+-- 1, 3, 5, 7, 9
+```
+
+###
