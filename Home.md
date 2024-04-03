@@ -2,8 +2,8 @@ Welcome to the kiel-wiki wiki Home
 
 *** 
 
-# Unit Test
-* see [[Unit Test]]
+# Test
+* see [[Test]]
 
 ***
 # Kotlin
