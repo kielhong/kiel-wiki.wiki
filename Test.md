@@ -9,3 +9,7 @@
 
 # Test Fixture
 * Gradle test fixtures : https://docs.gradle.org/current/userguide/java_testing.html#sec:java_test_fixtures 
+
+# Kover (Code Coverage)
+* kover : https://github.com/Kotlin/kotlinx-kover
+* 0.6.x -> 0.7.x Migration Guide : https://github.com/Kotlin/kotlinx-kover/blob/v0.7.0-Alpha/docs/migration-to-0.7.0.md
