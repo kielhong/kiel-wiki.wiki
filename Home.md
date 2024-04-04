@@ -1,4 +1,4 @@
-Welcome to the kiel-wiki wiki Home
+Welcome to the kiel wiki Home
 
 *** 
 
