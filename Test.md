@@ -14,5 +14,5 @@
 
 # Kover (Code Coverage)
 * kover : https://github.com/Kotlin/kotlinx-kover
-* [0.6.x -> 0.7.0 Migration Guide](https://github.com/Kotlin/kotlinx-kover/blob/main/kover-gradle-plugin/docs/migrations/migration-to-0.7.0.md)
-* [0.7.x -> 0.8.0 Migration Guide](https://github.com/Kotlin/kotlinx-kover/blob/main/kover-gradle-plugin/docs/migrations/migration-to-0.8.0.md)
+  * [0.6.x -> 0.7.0 Migration Guide](https://github.com/Kotlin/kotlinx-kover/blob/main/kover-gradle-plugin/docs/migrations/migration-to-0.7.0.md)
+  * [0.7.x -> 0.8.0 Migration Guide](https://github.com/Kotlin/kotlinx-kover/blob/main/kover-gradle-plugin/docs/migrations/migration-to-0.8.0.md)
