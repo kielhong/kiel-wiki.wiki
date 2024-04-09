@@ -33,3 +33,7 @@ pie title 나의 하루
     "운동" : 1
     "기타" : 5
 ```
+
+***
+# AI
+* github copilot : https://docs.github.com/ko/copilot/quickstart
