@@ -23,7 +23,7 @@ Welcome to the kiel wiki Home
 * see [[Database]]
 
 *** 
-# Mermaid Diagram
+# Documentation
 * see [[Mermaid]]
 
 ***
