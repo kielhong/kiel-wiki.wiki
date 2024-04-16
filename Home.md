@@ -2,8 +2,7 @@ Welcome to the kiel wiki Home
 
 *** 
 
-# Test
-* see [[Test]]
+# [[Test]]
 
 ***
 # Programming Language
@@ -11,16 +10,13 @@ Welcome to the kiel wiki Home
 * [[Kotlin]]
 
 ***
-# Spring
-* see [[Spring]]
+# [[Spring]]
 
 ***
-# Cloud
-* see [[Cloud]]
+# [[Cloud]]
 
 ***
-# Database
-* see [[Database]]
+# [[Database]]
 
 *** 
 # Documentation
