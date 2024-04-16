@@ -6,6 +6,6 @@
 # [[Cloud]]
 # [[Database]]
 # Documentation
-* [Mermaid Diagram](Mermaid)
+* [[Mermaid Diagram]]
 # Gradle
 # AI
