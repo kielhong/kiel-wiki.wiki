@@ -24,7 +24,7 @@ Welcome to the kiel wiki Home
 
 *** 
 # Documentation
-* see [[Mermaid]]
+* [[Mermaid Diagram]]
 
 ***
 # Gradle
