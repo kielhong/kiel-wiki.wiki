@@ -6,8 +6,9 @@ Welcome to the kiel wiki Home
 * see [[Test]]
 
 ***
-# Kotlin
-* see [[Kotlin]]
+# Programming Language
+* [[Java]]
+* [[Kotlin]]
 
 ***
 # Spring
