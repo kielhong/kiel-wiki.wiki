@@ -29,3 +29,11 @@ Welcome to the kiel wiki Home
 ***
 # AI
 * github copilot : https://docs.github.com/ko/copilot/quickstart
+
+*** 
+# CI/CD
+* gitlab ci 
+  * `inputs`
+    * `spec:inputs` :  define input parameters 
+    * `include:inputs` : pass input values
+  * `needs` : execute jobs out-of-order. DAG 구성에 쓰임
