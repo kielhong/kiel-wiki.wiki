@@ -1,6 +1,9 @@
 # SQL Standard
 * [SQL Standard 히스토리 요약](https://learnsql.com/blog/history-of-sql-standards)
 * [SQL 별 Date time funtion](https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/Date_and_time_functions)
+  * 현재 시각 : `CURRENT_TIMESTAMP`
+  * 날짜 추가 : `arg1 +- interval N days`
+  * 타입 전환 : `CAST (x AS STRING)`
 
 # H2 Database
 ## Range Table
