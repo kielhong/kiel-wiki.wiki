@@ -1,3 +1,7 @@
+# SQL Standard
+* [SQL Standard 히스토리 요약](https://learnsql.com/blog/history-of-sql-standards)
+* [SQL 별 Date time funtion](https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Functions_and_expressions/Date_and_time_functions)
+
 # H2 Database
 ## Range Table
 * 링크 : https://www.h2database.com/html/systemtables.html
