@@ -5,6 +5,8 @@
 
 ![inverted index structure example](https://www.baeldung.com/wp-content/ql-cache/quicklatex.com-283cfd0b62d1ce025b4d9951e1cd6fdd_l3.svg)
 
+* MySql 은 [InnoDB Full-Text Indexes](https://dev.mysql.com/doc/refman/8.0/en/innodb-fulltext-index.html)로 제공
+* Postgres는 [Generalized Inverted Index](https://www.postgresql.org/docs/current/gin-intro.html)로 제공
 ---
 # SQL
 ## SQL Standard
