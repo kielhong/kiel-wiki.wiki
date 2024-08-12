@@ -23,3 +23,16 @@
 * 신규 task -> `./gradlew kotest`
 * output 을 좀 더 읽기 쉬운 형태로 제공
 * kotest 5.5.5 부터 추가된 듯
+
+# Mockk
+## static method 테스트
+> [!NOTE]
+> extension으로 추가된 mehtod는 statically 적용됨 \
+> https://kotlinlang.org/docs/extensions.html#extensions-are-resolved-statically
+
+해당 method를 mockkStatic을 이용해서 mock으로 만든다
+```
+mockkStatic(ProductJpaRepository::findByShopId)
+every { productJpaRepository.findByShopId(any(), any(), any()) } returns emptyList()
+unmockkStatic(ProductJpaRepository::findByShopId)
+```
