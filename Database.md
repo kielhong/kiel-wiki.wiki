@@ -16,6 +16,10 @@
   * 날짜 추가 : `arg1 +- interval N days`
   * 타입 전환 : `CAST (x AS STRING)`
 
+## MySql binary vs varbinary
+* https://dev.mysql.com/doc/refman/8.4/en/binary-varbinary.html
+* 주의 `When BINARY values are stored, they are right-padded with the pad value to the specified length.`
+* UUID 저장시 binary 타입으로 할 경우 binary(16)으로 지정 필요
 ---
 # Product
 ## H2 Database
