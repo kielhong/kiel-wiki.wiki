@@ -25,6 +25,7 @@ Welcome to the kiel wiki Home
 ***
 # Gradle
 * [Use buildSrc to abstract imperative logic](https://docs.gradle.org/current/userguide/organizing_gradle_projects.html#sec:build_sources)
+* [[flyway]]
 
 ***
 # AI
